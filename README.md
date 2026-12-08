@@ -22,7 +22,7 @@ Leyi Xu<sup>1</sup>, Feihu Zhang<sup>2</sup>, Xun Cao<sup>1</sup>, Jiaheng Liu<s
 
 ## Code availability
 
-**The implementation is not publicly released yet.** This repository currently hosts the paper overview and citation. Please visit the [project page](https://spatiaos.github.io/projects/decompile-to-learn/) for results and interactive showcases.
+**The code will be released in this repository. Stay tuned!** Please visit the [project page](https://spatiaos.github.io/projects/decompile-to-learn/) for results and interactive showcases.
 
 ## Overview
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Decompile to Learn</h1>
+<img src="assets/wordmark.png" alt="Decompile to Learn" width="600">
 <h3>Self-Improving 3D Agents via Skill Distillation<br>from Long-Horizon Trajectories</h3>
 
 <p>
